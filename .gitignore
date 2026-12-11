@@ -12,6 +12,9 @@
 
 # testing
 /coverage
+*test*.php
+*test*.js
+*debug*.php
 
 # next.js
 /.next/
@@ -32,6 +35,7 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+!.env.local.example
 
 # vercel
 .vercel
@@ -39,3 +43,48 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# uploads
+/uploads/*
+!/uploads/.gitkeep
+
+# PHP temporary files
+*.tmp
+*.bak
+*.backup
+*.old
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Security
+config.local.php
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
+/logs/*
+!/logs/.gitkeep
+
+# Agent tasks (development only)
+/.agents/
+/.kiro/
+
+# SQL dumps and migrations
+*.sql
+*.sql.backup
+dump.sql
+import_*.sql
+
+# Backup folders
+/backup/
+backup/
