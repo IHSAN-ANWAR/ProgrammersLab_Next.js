@@ -107,7 +107,7 @@ users, courses, enrollments, teachers, chat_messages, certificates, job_applicat
 
 ## 📄 License
 
-[Your License]
+Build by ProgrammersLab Team
 
 ---
 
